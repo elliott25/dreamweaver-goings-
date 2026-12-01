@@ -1,0 +1,60 @@
+#Global-Navigation {
+    Height: 100%;
+}
+
+.Site-Header {
+    Position: fixed;
+    Top: 0;   
+    Right: 0;
+    Left: 0;
+    Height: 75px;
+    Background-Color: #888888;
+    Color: #000000;
+    Display: flex;
+}
+
+Button {
+    Height: 150%;
+    Width: 250%;
+    Background-Color: #888888;
+    Color: #000000;
+    Border-Color: #000000;
+    Border-Radius: 0;
+}
+
+Body {
+    Padding-Top: 70px;
+    Background-Color: #000000;
+    Color: #FFFFFF;
+    Display: flex;
+    Gap: 25px;
+}
+
+.Side-Nav {
+    Height: auto;
+    Width: 150px;
+    Position: fixed;
+    Z-Index: 1;
+    Top: 75px;
+    Left: 0;
+    Background-Color: #888888;
+    Overflow-X: hidden;
+}
+
+.Side-Nav a {
+    Text-Align: center;
+    Padding: 5px 10px 5px 15px;
+    Text-Decoration: none;
+    Font-Size: 20px;
+    Color: #000000;
+    Display: block;
+}
+
+.Side-Nav a:hover {
+    Color: #444444;
+}
+
+.Site-Text {
+    Margin-Left: 150px;
+    Padding: 0px 10px;
+}
