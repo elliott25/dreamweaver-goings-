@@ -8,15 +8,19 @@
     Right: 0;
     Left: 0;
     Height: 75px;
-    Background-Color: #888888;
+    Background-Color: #444444;
     Color: #000000;
     Display: flex;
+}
+
+.Site-Header h1 {
+    Padding-Left: 10px;
 }
 
 Button {
     Height: 150%;
     Width: 250%;
-    Background-Color: #888888;
+    Background-Color: #444444;
     Color: #000000;
     Border-Color: #000000;
     Border-Radius: 0;
@@ -37,7 +41,7 @@ Body {
     Z-Index: 1;
     Top: 75px;
     Left: 0;
-    Background-Color: #888888;
+    Background-Color: #444444;
     Overflow-X: hidden;
 }
 
@@ -51,7 +55,12 @@ Body {
 }
 
 .Side-Nav a:hover {
-    Color: #444444;
+    Color: #222222;
+}
+
+h2 {
+    Text-Align: center;
+    Color: #DDCC88
 }
 
 .Site-Text {
