@@ -70,8 +70,10 @@ Body {
 }
 
 h2 {
+    Font-Size: 30px;
     Text-Align: center;
-    Color: #CDA26F;
+    Color: #F3A0BD;
+    Text-Shadow: 2px 2px 2px #000000;
 }
 
 p {
