@@ -33,11 +33,13 @@ Button {
 }
 
 Body {
+    flex-direction: column;
     Z-Index: 0;
     Padding-Top: 125px;
     Background-Color: #9E7462;
     Display: flex;
     Gap: 25px;
+    min-height: 100vh;
 }
 
 .Side-Nav {
@@ -82,15 +84,27 @@ p {
 }
 
 .Content {
+    Flex: 1;
     Margin-Left: 175px;
     Padding: 0px 10px;
     Width: 100%;
+    Height: 90%;
 }
 
 .Site-Text {
     Height: auto;
     Width: 100%;
     Position: relative;
+}
+
+.Site-Footer {
+    Text-Align: Left;
+    Width: 100%;
+    Height: 50px;
+    Color: #F3A0BD;
+    Padding-Bottom: 15px;
+    Margin-Left: 175px;
+    position: relative;
 }
 
 .Movie video {
@@ -105,7 +119,7 @@ p {
 .Poster img {
     Border: 2px solid #CDA26F;
     Height: auto;
-    Width: auto;
+    Width: 25%;
     Position: relative;
     Top: 0;
 }
