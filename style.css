@@ -3,6 +3,7 @@
 }
 
 .Site-Header {
+    Z-Index: 1;
     Position: fixed;
     Top: 0;   
     Right: 0;
@@ -27,7 +28,8 @@ Button {
 }
 
 Body {
-    Padding-Top: 70px;
+    Z-Index: 0;
+    Padding-Top: 75px;
     Background-Color: #000000;
     Color: #FFFFFF;
     Display: flex;
@@ -63,7 +65,40 @@ h2 {
     Color: #DDCC88
 }
 
-.Site-Text {
+.Content {
     Margin-Left: 150px;
     Padding: 0px 10px;
+    Width: 100%;
+}
+
+.Site-Text {
+    Height: auto;
+    Width: 100%;
+    Position: relative;
+    Background-Color: black;
+}
+
+.Movie video {
+    Zoom: 50%;
+    Border: 1px solid #444444;
+    Height: auto;
+    Width: auto;
+    Position: relative;
+    Top: 0;
+}
+
+.Poster img {
+    Border: 1px solid #444444;
+    Height: auto;
+    Width: auto;
+    Position: relative;
+    Top: 0;
+}
+
+.Radio-Ad audio {
+    Border: 1px solid #444444;
+    Height: auto;
+    Width: auto;
+    Position: relative;
+    Top: 0;
 }
