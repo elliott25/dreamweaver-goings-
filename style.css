@@ -5,68 +5,82 @@
 .Site-Header {
     Z-Index: 1;
     Position: fixed;
-    Top: 0;   
-    Right: 0;
-    Left: 0;
-    Height: 75px;
-    Background-Color: #444444;
-    Color: #000000;
+    Top: -2px;   
+    Right: -2px;
+    Left: -2px;
+    Height: 122px;
+    Background-Color: #CDA26F;
+    Color: #F3A0BD;
     Display: flex;
+    Border: 5px solid #BC915E;
 }
 
 .Site-Header h1 {
+    Text-Shadow:
+        1px 1px 1px #000000,
+        1px 1px 1px #000000;
     Padding-Left: 10px;
+    Font-Size: 50px;
 }
 
 Button {
     Height: 150%;
     Width: 250%;
     Background-Color: #444444;
-    Color: #000000;
+    Color: #F3A0BD;
     Border-Color: #000000;
     Border-Radius: 0;
 }
 
 Body {
     Z-Index: 0;
-    Padding-Top: 75px;
-    Background-Color: #000000;
-    Color: #FFFFFF;
+    Padding-Top: 125px;
+    Background-Color: #9E7462;
     Display: flex;
     Gap: 25px;
 }
 
 .Side-Nav {
-    Height: auto;
-    Width: 150px;
+    Height: 100%;
+    Width: 175px;
     Position: fixed;
     Z-Index: 1;
-    Top: 75px;
+    Top: 125px;
     Left: 0;
-    Background-Color: #444444;
+    Background-Color: #CDA26F;
     Overflow-X: hidden;
+    Border-Right: 5px solid #BC915E;
 }
 
 .Side-Nav a {
+    Text-Shadow:
+        1px 1px 1px #000000,
+        1px 1px 1px #000000;
     Text-Align: center;
     Padding: 5px 10px 5px 15px;
     Text-Decoration: none;
-    Font-Size: 20px;
-    Color: #000000;
+    Font-Size: 25px;
+    Color: #F3A0BD;
     Display: block;
 }
 
 .Side-Nav a:hover {
-    Color: #222222;
+    Zoom: 125%;
+    Color: #E77DA3;
 }
 
 h2 {
     Text-Align: center;
-    Color: #DDCC88
+    Color: #CDA26F;
+}
+
+p {
+    Color: #FAF6E3;
+    Font-Size: 20px;
 }
 
 .Content {
-    Margin-Left: 150px;
+    Margin-Left: 175px;
     Padding: 0px 10px;
     Width: 100%;
 }
@@ -75,12 +89,11 @@ h2 {
     Height: auto;
     Width: 100%;
     Position: relative;
-    Background-Color: black;
 }
 
 .Movie video {
     Zoom: 50%;
-    Border: 1px solid #444444;
+    Border: 2px solid #CDA26F;
     Height: auto;
     Width: auto;
     Position: relative;
@@ -88,7 +101,7 @@ h2 {
 }
 
 .Poster img {
-    Border: 1px solid #444444;
+    Border: 2px solid #CDA26F;
     Height: auto;
     Width: auto;
     Position: relative;
@@ -96,7 +109,7 @@ h2 {
 }
 
 .Radio-Ad audio {
-    Border: 1px solid #444444;
+    Border: 2px solid #CDA26F;
     Height: auto;
     Width: auto;
     Position: relative;
