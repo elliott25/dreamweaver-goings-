@@ -127,7 +127,7 @@ p {
 .Radio-Ad audio {
     Border: 2px solid #CDA26F;
     Height: auto;
-    Width: auto;
+    Width: 50%;
     Position: relative;
     Top: 0;
 }
